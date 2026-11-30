@@ -97,11 +97,11 @@ Install the following before running the application:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DocuMind-AI.git
+git clone https://github.com/asindinesh/DocuMind-AI.git
 cd DocuMind-AI
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
+
 
 ### 2. Install Ollama Models
 
