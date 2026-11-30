@@ -1,0 +1,13 @@
+
+flask
+flask-cors
+python-dotenv
+langchain
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+pymupdf
+pandas
+tiktoken
+langchain-text-splitters
